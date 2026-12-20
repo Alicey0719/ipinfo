@@ -1,6 +1,6 @@
 services:
   install:
-    image: node:22-slim
+    image: node:26-slim
     working_dir: /app
     volumes:
       - .:/app
@@ -8,7 +8,7 @@ services:
     command: npm install
 
   dev:
-    image: node:22-slim
+    image: node:26-slim
     working_dir: /app
     volumes:
       - .:/app
@@ -19,7 +19,7 @@ services:
     command: npx wrangler dev --ip 0.0.0.0
 
   type-check:
-    image: node:22-slim
+    image: node:26-slim
     working_dir: /app
     volumes:
       - .:/app
@@ -27,7 +27,7 @@ services:
     command: npx tsc
 
   deploy:
-    image: node:22-slim
+    image: node:26-slim
     working_dir: /app
     volumes:
       - .:/app
